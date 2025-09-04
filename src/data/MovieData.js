@@ -1,0 +1,148 @@
+// Example static movie list (can replace with API later)
+const moviesData = [
+
+  { id: 1, 
+    title: "Leo", 
+    year: 2023, 
+    director: "Lokesh Kanagaraj" , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSbtgs7t10udqgnSNNwS78LglX0i_6GeH-oMB2LImCSReUe4c_t&psig=AOvVaw0_Kj8JbTmVBgOJ2g4RE0t-&ust=1755519663563000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMi72sDqkY8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/Po3jStA673E?si=oeqKHxc7ZHYYKZ4-"
+   },
+  
+    { id: 2, 
+    title: "Coolie", 
+    year: 2025, 
+    director: "Lokesh Kanagaraj" , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTVMNrkN4ICqVUubGYdgilbHiYoyJlezY-ComQqa_sEEPL3cPvu&psig=AOvVaw2SBIc6ngxiqCROBbVWT0Tn&ust=1755527420835000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCKj9qbSHko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/qeVfT2iLiu0?si=v3cKJFEUgFjG9nSv"
+   },
+   { id: 3, 
+    title: "Jailer", 
+    year: 2023, 
+    director: " Nelson Dilipkumar" , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcQFEE4JfpYRGUJjdqrr_T4M1w6LrQJ_vWgI8amXlOcMfAdXj9MU&psig=AOvVaw2oKhUzgsqYPDYrolD0ICBI&ust=1755536054145000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCKCercinko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/Y5BeWdODPqo?si=tlWntFsi0ZqAe8-1"
+   },
+   { id: 4, 
+    title: "GOAT", 
+    year: 2024, 
+    director: " Venkat Prabu" , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn2.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTaEKaHp3bBNYG1kdLNH4KTAOvprUuxUvvLdxy5bhAlN9wWEpZg&psig=AOvVaw33NKKQTxFw9KM5MgZc8-IE&ust=1755537763350000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIiqufetko8DFQAAAAAdAAAAABAK",
+    trailer:"https://www.youtube.com/embed/jxCRlebiebw?si=mkClC2Y3vylOiKF8"
+   },
+   { id: 5, 
+    title: "Good Bad Ugly", 
+    year: 2025, 
+    director: " Adhik Ravichandran" , 
+    img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHERRjNVxKZ6SfSK9x3GyF1UzODiQTPnIfrqr_21MPx3wJpaYY",
+    trailer:"https://www.youtube.com/embed/c9zWcnNR2q0?si=fQsCJGPdv81AIPyc"
+   },
+   { id: 6, 
+    title: "Master", 
+    director: "Lokesh Kanagaraj", 
+    year: 2021 , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn3.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSYQfIvAL9hPymsSd5nyOo7raJ-Gp0IGwikhGrecXP5Hc6B2EL-&psig=AOvVaw1eeua7PTrFZf40e0pu_Lvj&ust=1755540250614000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJD_w5m3ko8DFQAAAAAdAAAAABAK",
+    trailer:"https://www.youtube.com/embed/1_iUFT3nWHk?si=y-DJK60pDczEqE2A"
+  },
+   { id: 7, 
+    title: "Soorarai Pottru", 
+    director: "Sudha Kongara", 
+    year: 2020 , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn2.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTCXOxUOCiYN2CYVeh4xkeU-o0BlKPp42zFAaauf3rYrAfo3qsR&psig=AOvVaw2-5L3RqhAr6ftzvx1xYFcD&ust=1755540035547000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPDI2bO2ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/fa_DIwRsa9o?si=LMysU216DCMzhV-f"
+  },
+   { id: 8, 
+    title: "Vettaiyan", 
+    director: "T. J. Gnanavel", 
+    year: 2024 , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSzBvw9QNqx1HqtNOEVjGc9RLOe2uwzXELsfHo25fozDIH1C4nM&psig=AOvVaw1z0HDMMUTGG0lh_L0OYovZ&ust=1755540067938000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPCzs8K2ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/zPqMbwmGC1U?si=1VjnF22x4AGav-gK"
+  },
+  { id: 9, 
+    title: "Amaran", 
+    director: "Rajkumar Periasamy", 
+    year: 2024 , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR_2TWA9WZYrHcmi1s0pEYdVUzlySSWDTE-fkS4O8OXuoC5pwkx&psig=AOvVaw3eKZg0KkzEAfXcy0JChLUV&ust=1755540171295000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNjJsPm2ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/UPKLS4pRnSo?si=7M5g-4aKYi0Ww5Du"
+  },
+  { id: 10, 
+    title: "Demonte Colony 2", 
+    director: "Ajay Gnanamuthu", 
+    year: 2024 , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn2.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSXl7Vjg80o85GVZnNcfbTIP5V4tN0qydZ0IM7JTJpqWTSq-KKW&psig=AOvVaw2jjMOaVWe0OqlLOaOJgr16&ust=1755540302624000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNDplLK3ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/NlWgTUFwpIk?si=Ep5ztn9j6EPeqO8W"
+  },
+  { id: 11, 
+    title: "Gangers", 
+    director: "Sundar. C", 
+    year: 2025 , 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn2.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSfsxA-MM3OvB9G0zbLUbuND0s4hORvaxxWrSOO6BZTJUnrN60H&psig=AOvVaw3-jnmu7TcAcaLlRRIANS2H&ust=1755540416566000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMCovui3ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/7sx2CIUBiDY?si=3qEO7swQFw3NUGiH"
+  },
+  { id: 12, 
+    title: "Enthiran", 
+    director: "S. Shankar", 
+    year: 2010, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTU8IOwXKKxPMAeJAJUpntlOK6ocydC_gPfjUK9WxitbZZwjdpZ&psig=AOvVaw29k5VKXilbINpa5IN4aVjj&ust=1755540487826000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOD1mYu4ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/sY_F6issHsU?si=jB2X_YzaHVwjcw73"
+   },
+   { id: 13, 
+    title: "2.0", 
+    director: "S. Shankar", 
+    year: 2018, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcS5vS51NF2oXKrSw-CObiKFkkrh-0SHkDb5dbPvETiX25RmuQJJ&psig=AOvVaw20RuSgSMVCYxUPMfUkT5CT&ust=1755541063563000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOCdlZ66ko8DFQAAAAAdAAAAABAQ",
+    trailer:"https://www.youtube.com/embed/jrETX2eDhL8?si=Y3x8025_Fp51L2JP"
+   },
+    { id: 14, 
+    title: "Bahubali", 
+    director: "S. S. Rajamouli", 
+    year: 2015, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn3.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSDRNYFW-fzP9z3YXbifCIkR-cQUyheoG6gdL1hkdIKT20OKGOF&psig=AOvVaw1Ff409XKystKr0ExluE12Y&ust=1755540616995000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCKi1wMi4ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/64KCdvkgk2M?si=yBs_RjAP1Aa2AbXi"
+   },
+   { id: 15, 
+    title: "Bahubali 2 The Conclution", 
+    director: "S. S. Rajamouli", 
+    year: 2017, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTnMA16Y55ki6WxoLTdTmxNnKwYCZiNwi0DvCakttCRBQgZyJpJ&psig=AOvVaw3uQEuXxKxd2bxU6OUHYFYt&ust=1755540890126000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLiH-825ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/94BzBOpv42g?si=_znNyNhyf6EO-c2s"
+   },
+   { id: 16, 
+    title: "Retro", 
+    director: "Karthik Subbaraj", 
+    year: 2025, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcQeqvbd-AeWlgWDUsSc2yE4M0FQPUHz4CBmQ_ljL77yDj61UqJ8&psig=AOvVaw3sFeYRw9GidvjXggi9HJ_u&ust=1755541298600000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCKCEiY27ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/ZnH_2I0WoFQ?si=t6fpCkvbn1xUciRr"
+   },
+    { id: 17, 
+    title: "Thiruchitrambalam", 
+    director: "Karthik Subbaraj", 
+    year: 2022, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn3.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcRl043AIPi_PG84cWPP0FUzRhm4_zrEaF2NBkNaMYrP9nvDDhZb&psig=AOvVaw3UVxody36Le7jeaAihkGzj&ust=1755541453825000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNCam-S7ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/tNnPHz1u3RM?si=JHFEnKcm_hVz5lP1"
+   },
+    { id: 18, 
+    title: "Maharaja", 
+    director: "Nithilan Saminathan", 
+    year: 2024, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcQcNJ-hpfPlzccG-2l8Kq1R-kgmMJ0Fcpu1P1pykfuYjVnx_f8G&psig=AOvVaw0UOM9-gMRQSI774lqOoaN1&ust=1755541578256000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNi6upK8ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/tNnPHz1u3RM?si=JHFEnKcm_hVz5lP1"
+   },
+   { id: 19, 
+    title: "Ratsasan", 
+    director: "Nithilan Saminathan", 
+    year: 2018, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSucwb_0spBNW2qjcufFucVTUJhoJu_i4_1r6PXFWHOtLEwdQjH&psig=AOvVaw04LOdBXajji8xasGYvzH1f&ust=1755541645538000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCICpj7i8ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/GsrN7rNch9Y?si=SXFGdMd_r1y5XnR8"
+   },
+   { id: 20, 
+    title: "Vikram", 
+    director: "Lokesh Kanagaraj", 
+    year: 2022, 
+    img:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn2.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcQePndb2bpcl_w5Gmz1o2HYpcpuAALl_jJ-XvYz-IvbdDUr5K1i&psig=AOvVaw2k_NWVIpj9TQOBmGNQjr_A&ust=1755541757178000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIjT--e8ko8DFQAAAAAdAAAAABAE",
+    trailer:"https://www.youtube.com/embed/OKBMCL-frPU?si=ycA3f7BefEzumhkK"
+   },
+   
+];
+
+export default moviesData;
